@@ -1,0 +1,5 @@
+Working with GitHub for requirements management has been a great learning experience. I learned how collaborative tools like issues, labels, and wikis can streamline the process of managing and tracking requirements. GitHub allows for clear version control and makes it easy to assign responsibilities, ensuring everyone stays aligned with the project's progress. The Kanban board was particularly useful for visualizing tasks and moving them through stages like To Do, In Progress, and Done, making the workflow more efficient.
+
+However, a challenge I faced was organizing complex requirements into manageable issues. At times, it felt overwhelming to break down functional and non-functional requirements into separate GitHub issues while keeping everything well categorized. Additionally, using GitHub’s wiki feature for documenting requirements in Markdown could be a bit challenging when needing to present them in more structured formats like UML diagrams or flowcharts.
+
+Overall, GitHub proved to be a valuable tool for managing requirements, but it requires careful planning and organization, especially when dealing with large or complex projects.
